@@ -1,2 +1,2 @@
-# Entertainment-Website-Using-Css-java-script
-Just create a simple wensite using JS and css
+# Entertainment-website
+This website was designed and developed as a group project. I developed the latest releases image gallery and the page sitemap using SVG.
